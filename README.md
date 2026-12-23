@@ -1,13 +1,13 @@
 🌐 Mari Muthu Prakash M — Portfolio Website
 🚀 About the Project
 
-This is my personal portfolio website built to showcase my skills, projects, and experience as a Full Stack Web Developer.
+This is my personal portfolio website built to showcase my skills, projects, and experience as a Software Developer.
 
 The website highlights my journey, technical expertise, and real-world projects with a modern UI and smooth user experience.
 
 👨‍💻 About Me
 
-Hi! I'm Mari Muthu Prakash M, a passionate Computer Science student and full-stack developer.
+Hi! I'm Mari Muthu Prakash M, a passionate Computer Science student and software developer.
 
 🎓 Pursuing B.Sc Computer Science
 💡 Passionate about Web Development & UI Design
